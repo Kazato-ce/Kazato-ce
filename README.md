@@ -58,37 +58,10 @@
   <img src="https://img.shields.io/badge/PID_Control-0EA5E9?style=flat-square" alt="PID Control" />
 </p>
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">📈 Contribution Graph</h2>
 
-<table align="center">
-  <tr>
-    <th>Project</th>
-    <th>Tech Stack</th>
-    <th>Link</th>
-  </tr>
-  <tr>
-    <td><b>Two-Wheel Self-Balancing Robot</b></td>
-    <td><code>STM32F405</code> <code>MPU6050</code> <code>TMC2208</code> <code>PID</code></td>
-    <td align="center"><a href="https://github.com/Kazato-ce/XECANBANGFINAL">Code</a> &bull; <a href="https://github.com/Kazato-ce/Lab05">Sim</a> &bull; <a href="https://github.com/Kazato-ce/xe-hai-banh-3d">3D</a></td>
-  </tr>
-  <tr>
-    <td><b>Autonomous Lane Following Car</b></td>
-    <td><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>PID</code></td>
-    <td align="center"><a href="https://github.com/Kazato-ce/Train-land">Code</a></td>
-  </tr>
-  <tr>
-    <td><b>LoRa Mesh — Smart Agriculture</b></td>
-    <td><code>LoRa</code> <code>IoT</code> <code>Sensor Networks</code></td>
-    <td align="center"><i>Soon</i></td>
-  </tr>
-  <tr>
-    <td><b>Flight Controller Research</b></td>
-    <td><code>STM32</code> <code>MPU6050</code> <code>nRF24L01</code> <code>ESC</code></td>
-    <td align="center"><i>Soon</i></td>
-  </tr>
-  <tr>
-    <td><b>ESP32 Matrix LED 16x64</b></td>
-    <td><code>ESP32</code> <code>C++</code> <code>MAX7219</code></td>
-    <td align="center"><a href="https://github.com/Kazato-ce/ESP32_Matrix_Led7219_Final">Code</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Kazato-ce">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&theme=tokyo-night&bg_color=0d1117&color=cbd5e1&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true" width="95%" alt="Contribution Graph" />
+  </a>
+</p>
