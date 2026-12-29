@@ -43,25 +43,34 @@
 <h2 align="center">🛠️ Tech Stack &amp; Developer Tools</h2>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,opencv,mysql,matlab,git,github,vscode,ubuntu,windows" alt="Tech Stack" />
-  </a>
+  <a href="https://en.cppreference.com/w/c" target="_blank"><img src="https://skillicons.dev/icons?i=c" width="44" alt="C" /></a>
+  <a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" width="44" alt="C++" /></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=py" width="44" alt="Python" /></a>
+  <a href="https://www.arduino.cc/" target="_blank"><img src="https://skillicons.dev/icons?i=arduino" width="44" alt="Arduino" /></a>
+  <a href="https://opencv.org/" target="_blank"><img src="https://skillicons.dev/icons?i=opencv" width="44" alt="OpenCV" /></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" width="44" alt="MySQL" /></a>
+  <a href="https://www.mathworks.com/products/matlab.html" target="_blank"><img src="https://skillicons.dev/icons?i=matlab" width="44" alt="MATLAB" /></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" width="44" alt="Git" /></a>
+  <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" width="44" alt="VS Code" /></a>
+  <a href="https://ubuntu.com/" target="_blank"><img src="https://skillicons.dev/icons?i=ubuntu" width="44" alt="Ubuntu" /></a>
+  <a href="https://www.microsoft.com/windows" target="_blank"><img src="https://skillicons.dev/icons?i=windows" width="44" alt="Windows" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/Fusion_360-E05A2B?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
-  <img src="https://img.shields.io/badge/LibreCAD-1E293B?style=flat-square" alt="LibreCAD" />
-  <img src="https://img.shields.io/badge/Simulink-D9531E?style=flat-square" alt="Simulink" />
-  <img src="https://img.shields.io/badge/PID_Control-0EA5E9?style=flat-square" alt="PID Control" />
+  <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" target="_blank"><img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" /></a>
+  <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /></a>
+  <a href="https://www.kicad.org/" target="_blank"><img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" /></a>
+  <a href="https://www.autodesk.com/products/fusion-360" target="_blank"><img src="https://img.shields.io/badge/Fusion_360-E05A2B?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" /></a>
+  <a href="https://librecad.org/" target="_blank"><img src="https://img.shields.io/badge/LibreCAD-1E293B?style=flat-square" alt="LibreCAD" /></a>
+  <a href="https://www.mathworks.com/products/simulink.html" target="_blank"><img src="https://img.shields.io/badge/Simulink-D9531E?style=flat-square" alt="Simulink" /></a>
+  <a href="https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller" target="_blank"><img src="https://img.shields.io/badge/PID_Control-0EA5E9?style=flat-square" alt="PID Control" /></a>
 </p>
 
 <h2 align="center">📈 Contribution Graph</h2>
 
 <p align="center">
   <a href="https://github.com/Kazato-ce">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&theme=tokyo-night&bg_color=0d1117&color=cbd5e1&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true" width="95%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&bg_color=ffffff&color=1e293b&line=0284c7&point=0ea5e9&area=true&area_color=bae6fd&hide_border=true" width="95%" alt="Contribution Graph" />
   </a>
 </p>
