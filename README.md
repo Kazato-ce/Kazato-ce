@@ -1,89 +1,94 @@
-<div align="center">
+<h2 align="center">
+  <a href="https://github.com/Kazato-ce">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Hi%2C+I'm+Nguyen+Doan+Thanh+Phong;Computer+Engineering+Student+at+UIT;Embedded+Systems+%26+Robotics" alt="Typing SVG" />
+  </a>
+</h2>
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:38bdf8&height=160&section=header&text=Thanh%20Phong&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Embedded%20%26%20Robotics&descAlignY=60&descSize=16" width="100%" alt="Header" />
-
-<!-- Typing Subtitle -->
-<a href="https://github.com/Kazato-ce">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=STM32+%E2%80%A2+ESP32+%E2%80%A2+Robotics+%E2%80%A2+IoT;Build%2C+Experiment%2C+Debug%2C+Improve.;UIT+%E2%80%A2+VNU-HCM" alt="Typing SVG" />
-</a>
-
-<!-- Social & Views -->
-<p>
-  <a href="https://www.linkedin.com/in/phong-nguyen-a0baba384"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:pn226960@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://kazato-ce.github.io"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Kazato-ce&style=for-the-badge&color=1e293b&label=VIEWS" alt="Views" />
+<p align="center">
+  <b>
+  I'm a Computer Engineering student at the University of Information Technology (UIT), VNU-HCM, passionate about Embedded Systems, Robotics, Electronics, and Hardware-Software Integration.
+  </b>
 </p>
 
-</div>
+<h3>💫 About Me</h3>
 
-<!-- Compact About + Coder Sticker -->
-<table>
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="230" alt="coding gif">
+
+📌 <b>Studying Computer Engineering at UIT, VNU-HCM.</b> <br>
+🛠️ <b>Focused on Embedded Systems, Robotics, IoT, and Control Systems (PID).</b> <br>
+⚡ <b>Building real-world projects with STM32, ESP32, KiCad &amp; Fusion 360.</b> <br>
+🤖 <b>Exploring Computer Vision (OpenCV, YOLO) and Autonomous Systems.</b> <br>
+🚀 <b>Engineering mindset: <i>&ldquo;Build, Experiment, Debug, Improve.&rdquo;</i></b> <br>
+
+<br clear="right" />
+
+<h3>🔗 Connect with me</h3>
+
+<p>
+  <a href="mailto:pn226960@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/phong-nguyen-a0baba384" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Kazato-ce" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://kazato-ce.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Kazato-ce&style=for-the-badge&color=1e293b&label=VIEWS" alt="Profile Views" />
+</p>
+
+<h2 align="center">🛠️ Tech Stack &amp; Developer Tools</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,opencv,mysql,matlab,git,github,vscode,ubuntu,windows" alt="Tech Stack" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
+  <img src="https://img.shields.io/badge/Fusion_360-E05A2B?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
+  <img src="https://img.shields.io/badge/LibreCAD-1E293B?style=flat-square" alt="LibreCAD" />
+  <img src="https://img.shields.io/badge/Simulink-D9531E?style=flat-square" alt="Simulink" />
+  <img src="https://img.shields.io/badge/PID_Control-0EA5E9?style=flat-square" alt="PID Control" />
+</p>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
   <tr>
-    <td width="60%" valign="middle">
-      <h3><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="24" align="center" alt="rocket" /> About Me</h3>
-      <ul>
-        <li><b>Nguyen Doan Thanh Phong</b> — CE @ <b>UIT, VNU-HCM</b></li>
-        <li>Embedded Systems, Robotics, IoT &amp; Control</li>
-        <li>Hardware-Software Integration</li>
-        <li><i>&ldquo;Build, Experiment, Debug, Improve.&rdquo;</i></li>
-      </ul>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Coder GIF" />
-    </td>
+    <th>Project</th>
+    <th>Tech Stack</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td><b>Two-Wheel Self-Balancing Robot</b></td>
+    <td><code>STM32F405</code> <code>MPU6050</code> <code>TMC2208</code> <code>PID</code></td>
+    <td align="center"><a href="https://github.com/Kazato-ce/XECANBANGFINAL">Code</a> &bull; <a href="https://github.com/Kazato-ce/Lab05">Sim</a> &bull; <a href="https://github.com/Kazato-ce/xe-hai-banh-3d">3D</a></td>
+  </tr>
+  <tr>
+    <td><b>Autonomous Lane Following Car</b></td>
+    <td><code>Python</code> <code>YOLO</code> <code>OpenCV</code> <code>PID</code></td>
+    <td align="center"><a href="https://github.com/Kazato-ce/Train-land">Code</a></td>
+  </tr>
+  <tr>
+    <td><b>LoRa Mesh — Smart Agriculture</b></td>
+    <td><code>LoRa</code> <code>IoT</code> <code>Sensor Networks</code></td>
+    <td align="center"><i>Soon</i></td>
+  </tr>
+  <tr>
+    <td><b>Flight Controller Research</b></td>
+    <td><code>STM32</code> <code>MPU6050</code> <code>nRF24L01</code> <code>ESC</code></td>
+    <td align="center"><i>Soon</i></td>
+  </tr>
+  <tr>
+    <td><b>ESP32 Matrix LED 16x64</b></td>
+    <td><code>ESP32</code> <code>C++</code> <code>MAX7219</code></td>
+    <td align="center"><a href="https://github.com/Kazato-ce/ESP32_Matrix_Led7219_Final">Code</a></td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
-</p>
-
-<!-- Tech Stack (Compact Icons) -->
-<div align="center">
-  <h3>Tech Stack</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,git,github,vscode,ubuntu,windows&theme=dark" alt="Tech Icons" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-    <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-    <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
-    <img src="https://img.shields.io/badge/Fusion_360-E05A2B?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" />
-    <img src="https://img.shields.io/badge/LibreCAD-1E293B?style=flat-square" alt="LibreCAD" />
-    <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" alt="MATLAB" />
-    <img src="https://img.shields.io/badge/Simulink-D9531E?style=flat-square" alt="Simulink" />
-    <img src="https://img.shields.io/badge/PID-0EA5E9?style=flat-square" alt="PID" />
-  </p>
-</div>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
-</p>
-
-<!-- Compact Projects Table -->
-<div align="center">
-  <h3>Featured Projects</h3>
-</div>
-
-| Project | Stack | Repo |
-| :--- | :--- | :---: |
-| **Two-Wheel Self-Balancing Robot** | `STM32F405` `MPU6050` `TMC2208` `PID` | [Code](https://github.com/Kazato-ce/XECANBANGFINAL) &bull; [Sim](https://github.com/Kazato-ce/Lab05) &bull; [3D](https://github.com/Kazato-ce/xe-hai-banh-3d) |
-| **Autonomous Lane Following Car** | `Python` `YOLO` `OpenCV` `PID` | [Code](https://github.com/Kazato-ce/Train-land) |
-| **LoRa Mesh — Smart Agriculture** | `LoRa` `IoT` `Sensor Networks` | *Soon* |
-| **Flight Controller Research** | `STM32` `MPU6050` `nRF24L01` `ESC` | *Soon* |
-| **ESP32 Matrix LED 16x64** | `ESP32` `C++` `MAX7219` | [Code](https://github.com/Kazato-ce/ESP32_Matrix_Led7219_Final) |
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
-</p>
-
-<!-- GitHub Activity -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&theme=tokyo-night&bg_color=0d1117&color=93c5fd&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="95%" alt="Activity Graph" />
-</div>
-
-<!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a8a,100:0d1117&height=80&section=footer" width="100%" alt="Footer" />
