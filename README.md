@@ -80,22 +80,9 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
 </p>
 
-<!-- GitHub Stats -->
+<!-- GitHub Activity -->
 <div align="center">
-  <h3>GitHub Stats</h3>
-  <p>
-    <img height="155" src="https://github-readme-stats-fast.vercel.app/api?username=Kazato-ce&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=38bdf8" alt="Stats" />
-    <img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kazato-ce&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa" alt="Top Languages" />
-  </p>
-  <p>
-    <img src="https://streak-stats.demolab.com?user=Kazato-ce&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=60a5fa&currStreakLabel=60a5fa" alt="Streak" />
-  </p>
-  <p>
-    <img src="https://github-profile-trophy-eight.vercel.app/?username=Kazato-ce&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
-  </p>
-  <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&theme=tokyo-night&bg_color=0d1117&color=93c5fd&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="95%" alt="Activity Graph" />
-  </p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kazato-ce&theme=tokyo-night&bg_color=0d1117&color=93c5fd&line=38bdf8&point=f8fafc&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
 <!-- Footer Banner -->
